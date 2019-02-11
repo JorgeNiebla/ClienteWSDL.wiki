@@ -34,7 +34,7 @@ El servicio Web contiene 4 operaciones basicas que representan a las de una calc
 * Sumar
 * Restar
 * Multiplicar
-* Divider
+* Dividir
 
 Todos las operaciones requieren 2 parametros de tipo enteros y regresan un resultado de tipo entero tambien.
 
