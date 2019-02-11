@@ -31,10 +31,10 @@ Ejecutar de la siguiente manera:
 Nota Importante: los ejecutables/compilados son portables por lo que no deberia existir algun problema ejecutandolos independientemente del SO, ya sea windows, linux o macOs.
 
 El servicio Web contiene 4 operaciones basicas que representan a las de una calculadora, como son:
-Sumar
-Restar
-Multiplicar
-Divider
+* Sumar
+* Restar
+* Multiplicar
+* Divider
 
 Todos las operaciones requieren 2 parametros de tipo enteros y regresan un resultado de tipo entero tambien.
 
