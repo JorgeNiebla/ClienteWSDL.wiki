@@ -24,7 +24,7 @@ Ejecutar de la siguiente manera:
 
 ![Correr aplicacion](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar%20Aplicacion/Aplicacion%20corriendo.PNG)
 
-5. Finalmente para entrar a nuestra aplicacion debemos entrar desde un navegador, ya que es una aplicacion web, la dirección es la siguiente: [http://localhost:5000/cliente_wsdl.html](Dirección aplicación)
+5. Finalmente para entrar a nuestra aplicacion debemos entrar desde un navegador, ya que es una aplicacion web, la dirección es la siguiente: http://localhost:5000/cliente_wsdl.html
 
 ![Aplicacion Web](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar%20Aplicacion/Cliente%20Web.PNG)
 
@@ -39,5 +39,5 @@ Divider
 Todos las operaciones requieren 2 parametros de tipo enteros y regresan un resultado de tipo entero tambien.
 
 Para ver información del servicio web, su WSDL, son las siguientes direcciones:
-http://www.dneonline.com/calculator.asmx
-http://www.dneonline.com/calculator.asmx?WSDL
+* http://www.dneonline.com/calculator.asmx
+* http://www.dneonline.com/calculator.asmx?WSDL
