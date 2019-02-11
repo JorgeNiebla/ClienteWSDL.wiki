@@ -16,18 +16,28 @@ Ejecutar de la siguiente manera:
 
 ![Descargar solucion](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar%20Aplicacion/Descargar%20solucion.PNG)
 
-3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionándonos en el proyecto (ServiciosSOAP) desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
+3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionándonos en el proyecto (ClienteWSDL) desde la consola de comandos y posteriormente en la carpeta de "Compilacion".
 
-![Ubicar Ejecutables](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Ubicar%20Ejecutables.PNG)
+![Ubicar Compilacion](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar%20Aplicacion/Ubicar%20en%20folder%20de%20compilacion.PNG)
 
-4. Corremos el servidor (ServiciosSOAP.dll) ejecutando desde la consola "dotnet ServiciosSOAP/ServiciosSOAP.dll"
+4. Corremos la aplicacion (ClienteWSDL.dll) ejecutando desde la consola "dotnet ClienteWSDL.dll"
 
-![Correr servidor](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20servidor.PNG)
+![Correr aplicacion](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar%20Aplicacion/Aplicacion%20corriendo.PNG)
 
-5. Finalmente para comprobar que nuestros servicios están corriendo exitosamente, corremos el cliente abriendo otra consola de comandos y posicionándonos en la carpeta de "Ejecutables" para posteriormente correrlo con el comando "dotnet Cliente/Cliente.dll".
+5. Finalmente para entrar a nuestra aplicacion debemos entrar desde un navegador, ya que es una aplicacion web, la dirección es la siguiente: [http://localhost:5000/cliente_wsdl.html](Dirección aplicación)
 
-![Correr cliente](https://raw.githubusercontent.com/JorgeNiebla/ServiciosSOAP/master/Documentacion/Imagenes/Correr%20cliente.PNG)
+![Aplicacion Web](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar%20Aplicacion/Cliente%20Web.PNG)
 
 Nota Importante: los ejecutables/compilados son portables por lo que no deberia existir algun problema ejecutandolos independientemente del SO, ya sea windows, linux o macOs.
 
-Para ver información de los servicios, por favor seguir la siguiente página [Especificación de los Servicios](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Especificaci%C3%B3n-de-los-Servicios)
+El servicio Web contiene 4 operaciones basicas que representan a las de una calculadora, como son:
+Sumar
+Restar
+Multiplicar
+Divider
+
+Todos las operaciones requieren 2 parametros de tipo enteros y regresan un resultado de tipo entero tambien.
+
+Para ver información del servicio web, su WSDL, son las siguientes direcciones:
+http://www.dneonline.com/calculator.asmx
+http://www.dneonline.com/calculator.asmx?WSDL
