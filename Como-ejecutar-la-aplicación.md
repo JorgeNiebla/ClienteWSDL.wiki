@@ -2,7 +2,7 @@
 
 Para correr la aplicación son necesarios los siguientes prerequisitos:
 
-* .Net Core Runtime -> [Instalación de .Net Core Runtime](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Instalaci%C3%B3n-de-.Net-Core)
+* .Net Core Runtime 2.1.7 o posterior -> [Instalación de .Net Core Runtime](https://github.com/JorgeNiebla/ServiciosSOAP/wiki/Instalaci%C3%B3n-de-.Net-Core)
 * Git
 * Verificar que el puerto 5000 no esta ocupado o bloqueado por algun firewall.
 
