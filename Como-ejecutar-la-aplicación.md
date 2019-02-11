@@ -14,7 +14,7 @@ Ejecutar de la siguiente manera:
 
 2. Siguiente paso es posicionarse en la ubicación para descargar el proyecto, como por ejemplo en mi caso sería la carpeta projects (cd projects) y descargar el proyecto ejecutando "git clone https://github.com/JorgeNiebla/ClienteWSDL.git".
 
-![Descargar proyecto](https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar Aplicacion/Descargar solucion.PNG)
+![https://raw.githubusercontent.com/JorgeNiebla/ClienteWSDL/master/Documentacion/Ejecutar%20Aplicacion/Descargar%20solucion.PNG)
 
 3. Una vez descargado el proyecto, procedemos a ejecutar los paquetes compilados posicionándonos en el proyecto (ServiciosSOAP) desde la consola de comandos y posteriormente en la carpeta de "Ejecutables".
 
